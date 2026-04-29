@@ -2,7 +2,7 @@
 
 > **Coolify** is an open-source, self-hosted Platform-as-a-Service (PaaS) that lets you deploy applications, databases, and services on your own infrastructure — without relying on cloud platforms like Heroku, Vercel, or Railway.
 >
-> **Team Platform URL:** https://coolify.qualix.ai/ | **Version:** v4.0.0-beta
+> **Team Platform URL:** https://coolify.qualix.ai/ 
 
 ---
 
